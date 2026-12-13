@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import '../../app/record_demo_app.dart';
 import '../../core/lcd_pixel_font.dart';
@@ -112,7 +112,7 @@ class _ButtonPainter extends CustomPainter {
       canvas.drawRRect(
         RRect.fromRectAndRadius(faceRect.translate(0, 5), r),
         Paint()
-          ..color = Colors.black.withValues(alpha: 0.7)
+          ..color = const Color(0xFF000000).withValues(alpha: 0.7)
           ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 5),
       );
     }

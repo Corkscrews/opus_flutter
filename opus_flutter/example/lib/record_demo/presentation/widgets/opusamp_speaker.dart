@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import 'opusamp_lcd_surface.dart';
 
@@ -84,7 +84,10 @@ class _SpeakerGrillePainter extends CustomPainter {
       radius,
       Paint()
         ..shader = RadialGradient(
-          colors: [Colors.transparent, Colors.black.withValues(alpha: 0.45)],
+          colors: [
+            const Color(0x00000000),
+            const Color(0xFF000000).withValues(alpha: 0.45),
+          ],
           stops: const [0.55, 1.0],
         ).createShader(Rect.fromCircle(center: center, radius: radius)),
     );

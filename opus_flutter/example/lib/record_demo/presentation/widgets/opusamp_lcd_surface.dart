@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// The outer LCD glass panel — dark background, bevelled border, box shadow,
 /// and the subtle reflection/refraction overlays. Accepts any [child] so it
@@ -32,10 +32,10 @@ class OpusampLcdSurface extends StatelessWidget {
                       end: Alignment.bottomRight,
                       stops: const [0.0, 0.35, 0.5, 1.0],
                       colors: [
-                        Colors.white.withValues(alpha: 0.05),
-                        Colors.white.withValues(alpha: 0.015),
-                        Colors.transparent,
-                        Colors.transparent,
+                        const Color(0xFFFFFFFF).withValues(alpha: 0.05),
+                        const Color(0xFFFFFFFF).withValues(alpha: 0.015),
+                        const Color(0x00000000),
+                        const Color(0x00000000),
                       ],
                     ),
                   ),
@@ -55,8 +55,8 @@ class OpusampLcdSurface extends StatelessWidget {
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
                       colors: [
-                        Colors.white.withValues(alpha: 0.06),
-                        Colors.transparent,
+                        const Color(0xFFFFFFFF).withValues(alpha: 0.06),
+                        const Color(0x00000000),
                       ],
                     ),
                   ),
@@ -76,8 +76,8 @@ class OpusampLcdSurface extends StatelessWidget {
                       begin: Alignment.centerLeft,
                       end: Alignment.centerRight,
                       colors: [
-                        Colors.white.withValues(alpha: 0.04),
-                        Colors.transparent,
+                        const Color(0xFFFFFFFF).withValues(alpha: 0.04),
+                        const Color(0x00000000),
                       ],
                     ),
                   ),
@@ -97,8 +97,8 @@ class OpusampLcdSurface extends StatelessWidget {
                       begin: Alignment.bottomCenter,
                       end: Alignment.topCenter,
                       colors: [
-                        Colors.white.withValues(alpha: 0.025),
-                        Colors.transparent,
+                        const Color(0xFFFFFFFF).withValues(alpha: 0.025),
+                        const Color(0x00000000),
                       ],
                     ),
                   ),
@@ -118,8 +118,8 @@ class OpusampLcdSurface extends StatelessWidget {
                       begin: Alignment.centerRight,
                       end: Alignment.centerLeft,
                       colors: [
-                        Colors.white.withValues(alpha: 0.02),
-                        Colors.transparent,
+                        const Color(0xFFFFFFFF).withValues(alpha: 0.02),
+                        const Color(0x00000000),
                       ],
                     ),
                   ),
